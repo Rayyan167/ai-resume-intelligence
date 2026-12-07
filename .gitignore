@@ -1,0 +1,20 @@
+# Secrets - never commit real keys or passwords
+.env
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local databases / output
+db.sqlite3
+evaluation/results/*.json
+!evaluation/results/.gitkeep
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
