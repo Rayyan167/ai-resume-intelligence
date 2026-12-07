@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}Dashboard{% endblock %}
+{% block content %}
+<div class="page-head">
+  <h1>Dashboard</h1>
+  <a class="btn" href="{% url 'analyze' %}">+ New analysis</a>
+</div>
+<div id="dashboard-error" class="alert error hidden" role="alert"></div>
+<section class="stats">
+  <div class="stat"><div class="stat-label">Total analyses</div><div class="stat-value" id="stat-total">–</div></div>
+  <div class="stat"><div class="stat-label">Average estimated alignment</div><div class="stat-value" id="stat-average">–</div></div>
+  <div class="stat"><div class="stat-label">Latest analysis</div><div class="stat-value small" id="stat-latest">–</div></div>
+</section>
+<div class="grid-2">
+  <section class="card">
+    <h2>Recent analyses</h2>
+    <div id="recent-list"><p class="muted">Loading…</p></div>
+    <p><a href="{% url 'history' %}">View full history →</a></p>
+  </section>
+  <section class="card">
+    <h2>Most common missing skills</h2>
+    <p class="muted small">Requirements most often marked “missing” across recent analyses.</p>
+    <div id="missing-list"><p class="muted">Loading…</p></div>
+  </section>
+</div>
+{% endblock %}
+{% block scripts %}<script src="{% static 'js/dashboard.js' %}"></script>{% endblock %}

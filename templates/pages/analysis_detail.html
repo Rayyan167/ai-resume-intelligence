@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}Analysis #{{ pk }}{% endblock %}
+{% block content %}
+<div class="page-head">
+  <h1 id="detail-title">Analysis #{{ pk }}</h1>
+  <button class="btn danger" id="delete-btn">Delete analysis</button>
+</div>
+<div id="detail-error" class="alert error hidden" role="alert"></div>
+<div id="detail-root" data-analysis-id="{{ pk }}"><p class="muted">Loading…</p></div>
+{% endblock %}
+{% block scripts %}<script src="{% static 'js/detail.js' %}"></script>{% endblock %}

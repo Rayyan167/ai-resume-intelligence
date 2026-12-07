@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}New analysis{% endblock %}
+{% block content %}
+<div class="page-head"><h1>New analysis</h1></div>
+<div class="alert info">
+  Your resume file is processed in a temporary file and is <strong>not stored</strong>.
+  The extracted information and results <strong>are saved</strong> in the history (they contain personal data) until you delete them.
+  Scanned (image-only) PDFs are not supported because OCR is not implemented.
+</div>
+<form id="analyze-form" class="card form" novalidate>
+  <label for="resume-file">Resume (PDF or DOCX, max {{ max_upload_mb }} MB)</label>
+  <input type="file" id="resume-file" name="file" accept=".pdf,.docx" required>
+
+  <label for="job-description">Job description</label>
+  <textarea id="job-description" name="job_description" rows="14" required
+            placeholder="Paste the full job description here (at least 50 characters)…"></textarea>
+  <div class="small muted"><span id="jd-count">0</span> / 20000 characters</div>
+
+  <div id="form-error" class="alert error hidden" role="alert"></div>
+  <button type="submit" class="btn" id="submit-btn">Analyze resume</button>
+</form>
+<div id="loading" class="card loading hidden" aria-live="polite">
+  <div class="spinner"></div>
+  <div>
+    <strong>Analyzing…</strong>
+    <p class="muted small" id="loading-step">Extracting text and calling Gemini. This usually takes 20–60 seconds.</p>
+  </div>
+</div>
+{% endblock %}
+{% block scripts %}
+<script>window.MAX_UPLOAD_MB = {{ max_upload_mb }};</script>
+<script src="{% static 'js/analyze.js' %}"></script>
+{% endblock %}
