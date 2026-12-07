@@ -1,0 +1,15 @@
+Full-Stack Engineer (Node.js)
+
+Required skills:
+- JavaScript
+- Node.js
+- React
+- PostgreSQL
+- REST APIs
+- 4+ years of professional software engineering experience
+- Bachelor's degree in Computer Science or equivalent
+
+Preferred skills:
+- TypeScript
+- GraphQL
+- AWS

@@ -1,0 +1,18 @@
+Machine Learning Engineer
+
+Join our ML platform team to train and deploy models at scale.
+
+Required:
+- Python
+- PyTorch
+- TensorFlow
+- Machine Learning model development
+- Docker
+- Kubernetes
+- 3+ years of experience building ML systems
+- Master's degree in Computer Science or a related field
+
+Preferred:
+- MLOps
+- AWS SageMaker
+- SQL

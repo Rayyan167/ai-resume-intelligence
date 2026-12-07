@@ -1,0 +1,31 @@
+Ayesha Khan
+ayesha.khan@example.com | +1 555 0101 | Lahore, Pakistan
+
+SUMMARY
+Software engineering graduate who builds web backends with Python and Django.
+
+TECHNICAL SKILLS
+Languages: Python, JavaScript, SQL
+Frameworks: Django, Django REST Framework, Bootstrap
+Databases: PostgreSQL, SQLite
+Tools: Git, Docker, Postman
+
+EXPERIENCE
+Backend Developer Intern - Nexa Labs
+Jun 2023 - Dec 2023
+- Built REST API endpoints with Django REST Framework for an inventory product.
+- Wrote PostgreSQL queries and Django migrations; reduced a slow report from 9s to 2s.
+- Added pytest unit tests, raising coverage from 40% to 75%.
+
+Teaching Assistant - University of Engineering
+Jan 2022 - May 2023
+- Ran weekly lab sessions on data structures for 40 students.
+
+EDUCATION
+BSc Software Engineering, University of Engineering, 2024
+
+PROJECTS
+Job Tracker - Django app to track job applications, using PostgreSQL and Docker.
+
+CERTIFICATIONS
+AWS Certified Cloud Practitioner

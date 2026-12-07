@@ -1,0 +1,21 @@
+Daniel Okafor
+daniel.okafor@example.com | +44 20 7946 0102
+
+PROFILE
+Data analyst who turns retail sales data into dashboards and forecasts.
+
+SKILLS
+Languages: Python, SQL, R
+Libraries: pandas, NumPy, Matplotlib
+Tools: Tableau, Excel
+Databases: MySQL
+
+WORK EXPERIENCE
+Data Analyst - RetailCo
+Mar 2021 - Present
+- Built weekly Tableau dashboards used by 12 store managers.
+- Automated sales reports with Python and pandas, saving 6 hours per week.
+- Wrote SQL queries against a MySQL warehouse.
+
+EDUCATION
+BA Economics, University of Leeds, 2020

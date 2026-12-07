@@ -1,0 +1,13 @@
+Backend Java Developer
+
+Must have:
+- Java
+- Spring Boot
+- Kubernetes
+- SQL
+- 2+ years of backend development experience
+- Bachelor's degree in Computer Science
+
+Nice to have:
+- Kafka
+- Go

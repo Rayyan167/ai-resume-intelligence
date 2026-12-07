@@ -1,0 +1,26 @@
+Maria Lopez
+maria.lopez@example.com | +34 600 000 103
+
+SUMMARY
+Frontend developer with five years of experience building React applications.
+
+SKILLS
+Languages: JavaScript, TypeScript, HTML, CSS
+Frameworks: React, Next.js, Express
+Libraries: Jest
+Databases: MongoDB
+Tools: Git, Webpack, Figma
+
+EXPERIENCE
+Frontend Developer - PixelWorks
+Feb 2020 - Jan 2024
+- Built React and Next.js interfaces for e-commerce clients.
+- Integrated REST APIs with React frontends.
+- Wrote a small Express proxy service for image uploads.
+
+Freelance Web Developer
+Feb 2024 - Present
+- Deliver marketing websites in Next.js and TypeScript.
+
+EDUCATION
+BS Computer Science, Universidad de Valencia, 2019

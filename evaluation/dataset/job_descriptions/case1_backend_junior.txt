@@ -1,0 +1,19 @@
+Junior Backend Engineer (Python/Django)
+
+We are hiring a junior backend engineer to build and maintain our REST APIs.
+
+Requirements:
+- Strong Python skills
+- Experience with Django
+- Designing and consuming REST APIs
+- PostgreSQL
+- Version control with Git
+- At least 1 year of software development experience (internships count)
+- Bachelor's degree in Computer Science, Software Engineering or a related field
+
+Nice to have:
+- Docker
+- Celery
+- AWS
+
+Responsibilities: build API endpoints, write tests, review pull requests.
